@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+mediapipe
+opencv-python
+pillow
+numpy
+pydantic
